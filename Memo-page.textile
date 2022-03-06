@@ -1,3 +1,12 @@
+GitHub と workflow トリガーによるファイルの変更タイミング
+
+・master作って、featureで動作確認
+
+push　新規 
+push　変更 
+PR　　トピック？　ベース？　マージ後？ 
+merge　マージ後？
+=================================================
 first
 d8ca8d2344922022f99897abc226443f docker/Dockerfile
 change
